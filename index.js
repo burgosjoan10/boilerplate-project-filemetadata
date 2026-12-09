@@ -32,10 +32,3 @@ app.post("/api/fileanalyse", upload.single("upfile"), (req, res) => {
 app.listen(process.env.PORT || 3000, () => {
   console.log("Servidor funcionando");
 });
-
-{
-  "name": "imagen.png",
-  "type": "image/png",
-  "size": 24580
-}
-
